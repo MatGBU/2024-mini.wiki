@@ -26,7 +26,7 @@ A couple notable ones were:
 
 ***
 
-#Results/Demo
+# Results/Demo
 
 Here is an example of the layout of our DB: 
 
