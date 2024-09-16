@@ -29,7 +29,7 @@ A couple notable ones were:
 #Results/Demo
 
 Here is an example of the layout of our DB: 
-![](https://prnt.sc/EP3YrC5NrqEl)
+![image](https://github.com/user-attachments/assets/8b280d13-b543-4f24-a3b3-b87bdcdef85e)
 
 Here is the link to a full demo of the website:
 [Demo](https://youtu.be/zMxFPvkBlD4)
